@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hosted MonsterASP free-plan HTTP support is limited to the deployed website host. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">ufsaccommodation-qq.runasp.net</domain>
+    </domain-config>
+</network-security-config>
